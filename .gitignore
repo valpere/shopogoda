@@ -98,3 +98,5 @@ locales/bak/
 
 # Self-learn pattern data (per-session, local)
 _patterns/*.jsonl
+
+.agent
